@@ -1,0 +1,3 @@
+Lý do sai là:
+- sử dung decimal với số sau dấu phẩy quá ngắn
+- Description không nên sử dung text mà nên dung VARCHAR với giá trị lớn để tránh tràn bộ nhớ vì VARCHAR có thể tối ưu bộ nhớ với mỗi Description được điền vào
